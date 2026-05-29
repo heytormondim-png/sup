@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velho Oeste - p5.js</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.7.0/p5.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Menu Lateral -->
+        <nav class="sidebar">
+            <div class="menu-header">
+                <h1>🤠 Velho Oeste</h1>
+            </div>
+            <ul class="menu-list">
+                <li><button class="menu-btn active" data-section="home">🏠 Início</button></li>
+                <li><button class="menu-btn" data-section="info">📖 Informações</button></li>
+                <li><button class="menu-btn" data-section="gallery">🖼️ Galeria</button></li>
+                <li><button class="menu-btn" data-section="about">ℹ️ Sobre</button></li>
+            </ul>
+            <div class="menu-footer">
+                <p>🌵 Wild West Experience 🌵</p>
+            </div>
+        </nav>
+
+        <!-- Conteúdo Principal -->
+        <main class="content">
+            <!-- Seção Home -->
+            <section id="home" class="section active">
+                <div class="canvas-container" id="p5-container"></div>
+                <div class="welcome-overlay">
+                    <h2>Bem-vindo ao Velho Oeste</h2>
+                    <p>Explore a era das grandes aventuras</p>
+                </div>
+            </section>
+
+            <!-- Seção Informações -->
+            <section id="info" class="section">
+                <div class="info-content">
+                    <h2>📚 Informações sobre o Velho Oeste</h2>
+                    <div class="info-grid">
+                        <div class="info-card">
+                            <h3>🤠 Era Dourada (1865-1890)</h3>
+                            <p>O período mais icônico do Velho Oeste, marcado por fazendas, ferrovias e a expansão para o oeste.</p>
+                        </div>
+                        <div class="info-card">
+                            <h3>🐴 Cowboys e Pistoleiros</h3>
+                            <p>Os heróis e vilões da época, conhecidos por suas aventuras e duelos icônicos no deserto.</p>
+                        </div>
+                        <div class="info-card">
+                            <h3>🏜️ O Grande Deserto</h3>
+                            <p>Paisagens áridas e selvagens que moldaram a cultura e os valores do Velho Oeste.</p>
+                        </div>
+                        <div class="info-card">
+                            <h3>🏇 Cavalos e Transporte</h3>
+                            <p>Os cavalos eram essenciais para a vida cotidiana, trabalho e aventura na época.</p>
+                        </div>
+                        <div class="info-card">
+                            <h3>💎 Ouro e Mineração</h3>
+                            <p>A corrida do ouro atraiu milhares de pessoas buscando fortuna nas terras selvagens.</p>
+                        </div>
+                        <div class="info-card">
+                            <h3>🎪 Cultura e Entretenimento</h3>
+                            <p>Salões, duelos, rodeos e espetáculos que definiam a vida social do Velho Oeste.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Seção Galeria -->
+            <section id="gallery" class="section">
+                <div class="gallery-content">
+                    <h2>🖼️ Galeria Visual</h2>
+                    <div class="gallery-grid">
+                        <div class="gallery-item">
+                            <div class="gallery-placeholder">🌵</div>
+                            <p>Deserto Árido</p>
+                        </div>
+                        <div class="gallery-item">
+                            <div class="gallery-placeholder">🏜️</div>
+                            <p>Paisagem Selvagem</p>
+                        </div>
+                        <div class="gallery-item">
+                            <div class="gallery-placeholder">🤠</div>
+                            <p>Cowboy Icônico</p>
+                        </div>
+                        <div class="gallery-item">
+                            <div class="gallery-placeholder">🏜️</div>
+                            <p>Saloon do Oeste</p>
+                        </div>
+                        <div class="gallery-item">
+                            <div class="gallery-placeholder">🐴</div>
+                            <p>Cavalaria</p>
+                        </div>
+                        <div class="gallery-item">
+                            <div class="gallery-placeholder">⛏️</div>
+                            <p>Mineração de Ouro</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Seção Sobre -->
+            <section id="about" class="section">
+                <div class="about-content">
+                    <h2>ℹ️ Sobre Este Projeto</h2>
+                    <div class="about-text">
+                        <p>Este é um projeto interativo desenvolvido com <strong>p5.js</strong>, uma biblioteca JavaScript poderosa para criação de gráficos e visualizações.</p>
+                        <h3>🎨 Características</h3>
+                        <ul>
+                            <li>Interface temática do Velho Oeste</li>
+                            <li>Menu navegável para diferentes seções</li>
+                            <li>Visualizações interativas com p5.js</li>
+                            <li>Informações detalhadas sobre o período histórico</li>
+                            <li>Design responsivo e atrativo</li>
+                        </ul>
+                        <h3>🚀 Tecnologias</h3>
+                        <ul>
+                            <li><strong>p5.js</strong> - Criação de gráficos</li>
+                            <li><strong>HTML5</strong> - Estrutura</li>
+                            <li><strong>CSS3</strong> - Estilização</li>
+                            <li><strong>JavaScript</strong> - Interatividade</li>
+                        </ul>
+                        <p style="margin-top: 20px; font-style: italic;">Explore o Velho Oeste e divirta-se! 🌵🤠</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="sketch.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
